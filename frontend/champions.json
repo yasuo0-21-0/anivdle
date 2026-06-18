@@ -1,0 +1,3389 @@
+[
+  {
+    "id": "Aatrox",
+    "name": "Aatrox",
+    "gender": "Male",
+    "species": ["Darkin"],
+    "position": ["Top"],
+    "resource": "Manaless",
+    "range_type": "Melee",
+    "region": ["Shurima", "Runeterra"],
+    "release_year": 2013,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Aatrox.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ahri",
+    "name": "Ahri",
+    "gender": "Female",
+    "species": ["Vastaya"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ahri.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Akali",
+    "name": "Akali",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Middle", "Top"],
+    "resource": "Energy",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Akali.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Akshan",
+    "name": "Akshan",
+    "gender": "Male",
+    "species": ["Human", "Magicborn"],
+    "position": ["Middle", "Top"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shurima"],
+    "release_year": 2021,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Akshan.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Alistar",
+    "name": "Alistar",
+    "gender": "Male",
+    "species": ["Minotaur"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Runeterra"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Alistar.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Amumu",
+    "name": "Amumu",
+    "gender": "Male",
+    "species": ["Yordle", "Undead"],
+    "position": ["Jungle", "Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shurima"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Amumu.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Anivia",
+    "name": "Anivia",
+    "gender": "Female",
+    "species": ["God"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Freljord"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Anivia.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Annie",
+    "name": "Annie",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Noxus"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Annie.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Aphelios",
+    "name": "Aphelios",
+    "gender": "Male",
+    "species": ["Human", "Magicborn"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Targon"],
+    "release_year": 2019,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Aphelios.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ashe",
+    "name": "Ashe",
+    "gender": "Female",
+    "species": ["Human", "Iceborn"],
+    "position": ["Bottom", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Freljord"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ashe.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "AurelionSol",
+    "name": "Aurelion Sol",
+    "gender": "Male",
+    "species": ["Celestial", "Dragon"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Targon", "Runeterra"],
+    "release_year": 2016,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/AurelionSol.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Aurora",
+    "name": "Aurora",
+    "gender": "Female",
+    "species": ["Vastaya"],
+    "position": ["Middle", "Top"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Freljord"],
+    "release_year": 2024,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Aurora.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Azir",
+    "name": "Azir",
+    "gender": "Male",
+    "species": ["God-Warrior"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shurima"],
+    "release_year": 2014,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Azir.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Bard",
+    "name": "Bard",
+    "gender": "Male",
+    "species": ["God"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Runeterra"],
+    "release_year": 2015,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Bard.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Belveth",
+    "name": "Bel'Veth",
+    "gender": "Female",
+    "species": ["Void-being"],
+    "position": ["Jungle"],
+    "resource": "Manaless",
+    "range_type": "Melee",
+    "region": ["The Void"],
+    "release_year": 2022,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Belveth.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Blitzcrank",
+    "name": "Blitzcrank",
+    "gender": "Male",
+    "species": ["Golem"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Zaun"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Blitzcrank.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Brand",
+    "name": "Brand",
+    "gender": "Male",
+    "species": ["Magically Altered", "Human"],
+    "position": ["Jungle", "Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Freljord", "Runeterra"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Brand.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Briar",
+    "name": "Briar",
+    "gender": "Female",
+    "species": ["Magically Altered"],
+    "position": ["Jungle"],
+    "resource": "Health",
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Briar.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2023
+  },
+  {
+    "id": "Braum",
+    "name": "Braum",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2014,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Braum.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Caitlyn",
+    "name": "Caitlyn",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Piltover"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Caitlyn.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Camille",
+    "name": "Camille",
+    "gender": "Female",
+    "species": ["Magically Altered", "Human"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Piltover"],
+    "release_year": 2016,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Camille.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Cassiopeia",
+    "name": "Cassiopeia",
+    "gender": "Female",
+    "species": ["Magically Altered", "Human"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Noxus", "Shurima"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Cassiopeia.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Chogath",
+    "name": "Cho'Gath",
+    "gender": "Male",
+    "species": ["Void-being"],
+    "position": ["Top", "Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["The Void"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Chogath.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Corki",
+    "name": "Corki",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Middle", "Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bandle City", "Piltover"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Corki.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Darius",
+    "name": "Darius",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Darius.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Diana",
+    "name": "Diana",
+    "gender": "Female",
+    "species": ["Aspect", "Human"],
+    "position": ["Jungle", "Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Targon"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Diana.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "DrMundo",
+    "name": "Dr. Mundo",
+    "gender": "Male",
+    "species": ["Magically Altered", "Human"],
+    "position": ["Top", "Jungle"],
+    "resource": "Health",
+    "range_type": "Melee",
+    "region": ["Zaun"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/DrMundo.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Draven",
+    "name": "Draven",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Noxus"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Draven.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ekko",
+    "name": "Ekko",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Jungle", "Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Zaun"],
+    "release_year": 2015,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ekko.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Elise",
+    "name": "Elise",
+    "gender": "Female",
+    "species": ["Magically Altered", "Human"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Noxus", "Shadow Isles"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Elise.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 96,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Evelynn",
+    "name": "Evelynn",
+    "gender": "Female",
+    "species": ["Demon"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Runeterra"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Evelynn.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ezreal",
+    "name": "Ezreal",
+    "gender": "Male",
+    "species": ["Human", "Magicborn"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Piltover"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ezreal.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Fiddlesticks",
+    "name": "Fiddlesticks",
+    "gender": "Male",
+    "species": ["Demon"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Runeterra"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Fiddlesticks.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Fiora",
+    "name": "Fiora",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Demacia"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Fiora.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Fizz",
+    "name": "Fizz",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Bilgewater"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Fizz.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Galio",
+    "name": "Galio",
+    "gender": "Male",
+    "species": ["Golem"],
+    "position": ["Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Demacia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Galio.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Gangplank",
+    "name": "Gangplank",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Top", "Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Bilgewater"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Gangplank.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Garen",
+    "name": "Garen",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Top"],
+    "resource": "Manaless",
+    "range_type": "Melee",
+    "region": ["Demacia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Garen.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Gnar",
+    "name": "Gnar",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Top"],
+    "resource": "Rage",
+    "range_type": "Ranged",
+    "region": ["Freljord", "Bandle City"],
+    "release_year": 2014,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Gnar.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Gragas",
+    "name": "Gragas",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Top", "Jungle", "Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Gragas.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 144,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Graves",
+    "name": "Graves",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bilgewater"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Graves.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Gwen",
+    "name": "Gwen",
+    "gender": "Female",
+    "species": ["Magically Altered"],
+    "position": ["Top", "Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shadow Isles"],
+    "release_year": 2021,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Gwen.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Hecarim",
+    "name": "Hecarim",
+    "gender": "Male",
+    "species": ["Undead"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shadow Isles"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Hecarim.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Heimerdinger",
+    "name": "Heimerdinger",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Middle", "Top", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Piltover", "Bandle City"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Heimerdinger.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Hwei",
+    "name": "Hwei",
+    "gender": "Male",
+    "species": ["Human", "Magicborn"],
+    "position": ["Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2023,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Hwei.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Illaoi",
+    "name": "Illaoi",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Bilgewater"],
+    "release_year": 2015,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Illaoi.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Irelia",
+    "name": "Irelia",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Top", "Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Irelia.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ivern",
+    "name": "Ivern",
+    "gender": "Male",
+    "species": ["Magically Altered", "Human"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia", "Freljord"],
+    "release_year": 2016,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ivern.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Janna",
+    "name": "Janna",
+    "gender": "Female",
+    "species": ["God"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Janna.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "JarvanIV",
+    "name": "Jarvan IV",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Jungle", "Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Demacia"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/JarvanIV.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Jax",
+    "name": "Jax",
+    "gender": "Male",
+    "species": ["Magically Altered"],
+    "position": ["Top", "Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Icathia", "Runeterra"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Jax.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Jayce",
+    "name": "Jayce",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Top", "Middle"],
+    "resource": "Mana",
+    "range_type": "Varies",
+    "region": ["Piltover"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Jayce.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Jhin",
+    "name": "Jhin",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2016,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Jhin.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Jinx",
+    "name": "Jinx",
+    "gender": "Female",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun"],
+    "release_year": 2013,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Jinx.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kaisa",
+    "name": "Kai'Sa",
+    "gender": "Female",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Bottom", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["The Void", "Shurima"],
+    "release_year": 2018,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kaisa.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kalista",
+    "name": "Kalista",
+    "gender": "Female",
+    "species": ["Undead"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shadow Isles"],
+    "release_year": 2014,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kalista.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Karma",
+    "name": "Karma",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Support", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Karma.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Karthus",
+    "name": "Karthus",
+    "gender": "Male",
+    "species": ["Undead"],
+    "position": ["Jungle", "Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shadow Isles", "Noxus"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Karthus.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kassadin",
+    "name": "Kassadin",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["The Void", "Shurima"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kassadin.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Katarina",
+    "name": "Katarina",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Middle"],
+    "resource": "Manaless",
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Katarina.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kayle",
+    "name": "Kayle",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Top", "Middle"],
+    "resource": "Mana",
+    "range_type": "Varies",
+    "region": ["Targon", "Demacia"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kayle.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kayn",
+    "name": "Kayn",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Ionia", "Noxus"],
+    "release_year": 2017,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kayn.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kennen",
+    "name": "Kennen",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Top", "Middle"],
+    "resource": "Energy",
+    "range_type": "Ranged",
+    "region": ["Ionia", "Bandle City"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kennen.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Khazix",
+    "name": "Kha'Zix",
+    "gender": "Male",
+    "species": ["Void-being"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["The Void"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Khazix.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kindred",
+    "name": "Kindred",
+    "gender": "Other",
+    "species": ["God"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Runeterra"],
+    "release_year": 2015,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kindred.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Kled",
+    "name": "Kled",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Top", "Middle"],
+    "resource": "Courage",
+    "range_type": "Melee",
+    "region": ["Noxus", "Bandle City"],
+    "release_year": 2016,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Kled.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "KogMaw",
+    "name": "Kog'Maw",
+    "gender": "Male",
+    "species": ["Void-being"],
+    "position": ["Bottom", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["The Void"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/KogMaw.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Leblanc",
+    "name": "LeBlanc",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Noxus"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Leblanc.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "LeeSin",
+    "name": "Lee Sin",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Jungle"],
+    "resource": "Energy",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/LeeSin.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Leona",
+    "name": "Leona",
+    "gender": "Female",
+    "species": ["Aspect", "Human"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Targon"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Leona.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Lillia",
+    "name": "Lillia",
+    "gender": "Female",
+    "species": ["Magicborn"],
+    "position": ["Jungle", "Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2020,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Lillia.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Lissandra",
+    "name": "Lissandra",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Freljord"],
+    "release_year": 2013,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Lissandra.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Lucian",
+    "name": "Lucian",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Bottom", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Demacia"],
+    "release_year": 2013,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Lucian.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Lulu",
+    "name": "Lulu",
+    "gender": "Female",
+    "species": ["Yordle"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bandle City"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Lulu.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Lux",
+    "name": "Lux",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Demacia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Lux.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Malphite",
+    "name": "Malphite",
+    "gender": "Male",
+    "species": ["Golem"],
+    "position": ["Top", "Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Icathia", "Shurima"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Malphite.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Malzahar",
+    "name": "Malzahar",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["The Void", "Shurima"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Malzahar.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Maokai",
+    "name": "Maokai",
+    "gender": "Male",
+    "species": ["Magicborn"],
+    "position": ["Support", "Jungle", "Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shadow Isles"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Maokai.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "MasterYi",
+    "name": "Master Yi",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/MasterYi.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Milio",
+    "name": "Milio",
+    "gender": "Male",
+    "species": ["Human", "Magicborn"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ixtal"],
+    "release_year": 2023,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Milio.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 336,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "MissFortune",
+    "name": "Miss Fortune",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bilgewater"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/MissFortune.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "MonkeyKing",
+    "name": "Wukong",
+    "gender": "Male",
+    "species": ["Vastaya"],
+    "position": ["Top", "Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/MonkeyKing.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Mordekaiser",
+    "name": "Mordekaiser",
+    "gender": "Male",
+    "species": ["Revenant"],
+    "position": ["Top"],
+    "resource": "Shield",
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Mordekaiser.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Morgana",
+    "name": "Morgana",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Support", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Demacia", "Targon"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Morgana.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Naafiri",
+    "name": "Naafiri",
+    "gender": "Female",
+    "species": ["Darkin", "Dog"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shurima"],
+    "release_year": 2023,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Naafiri.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Nami",
+    "name": "Nami",
+    "gender": "Female",
+    "species": ["Vastaya"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bilgewater"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Nami.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Nasus",
+    "name": "Nasus",
+    "gender": "Male",
+    "species": ["God-Warrior"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shurima"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Nasus.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Nautilus",
+    "name": "Nautilus",
+    "gender": "Male",
+    "species": ["Revenant"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Bilgewater"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Nautilus.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Neeko",
+    "name": "Neeko",
+    "gender": "Female",
+    "species": ["Vastaya"],
+    "position": ["Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ixtal"],
+    "release_year": 2018,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Neeko.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Nidalee",
+    "name": "Nidalee",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ixtal"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Nidalee.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 384,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Nilah",
+    "name": "Nilah",
+    "gender": "Female",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Bilgewater"],
+    "release_year": 2022,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Nilah.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 0,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Nocturne",
+    "name": "Nocturne",
+    "gender": "Male",
+    "species": ["Demon"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Runeterra"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Nocturne.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 48,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Nunu",
+    "name": "Nunu & Willump",
+    "gender": "Male",
+    "species": ["Human", "Magicborn"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Nunu.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 96,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Olaf",
+    "name": "Olaf",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Top", "Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Olaf.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 144,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Orianna",
+    "name": "Orianna",
+    "gender": "Female",
+    "species": ["Golem"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Piltover"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Orianna.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 192,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ornn",
+    "name": "Ornn",
+    "gender": "Male",
+    "species": ["God"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2017,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ornn.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 240,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Pantheon",
+    "name": "Pantheon",
+    "gender": "Male",
+    "species": ["Aspect", "Human"],
+    "position": ["Top", "Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Targon"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Pantheon.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 288,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Poppy",
+    "name": "Poppy",
+    "gender": "Female",
+    "species": ["Yordle"],
+    "position": ["Top", "Jungle", "Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Demacia", "Bandle City"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Poppy.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 336,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Pyke",
+    "name": "Pyke",
+    "gender": "Male",
+    "species": ["Revenant"],
+    "position": ["Support", "Middle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Bilgewater"],
+    "release_year": 2018,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Pyke.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 384,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Qiyana",
+    "name": "Qiyana",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Middle", "Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Ixtal"],
+    "release_year": 2019,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Qiyana.png",
+      "sprite": {
+        "file": "champion0.png",
+        "x": 432,
+        "y": 432,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Quinn",
+    "name": "Quinn",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Demacia"],
+    "release_year": 2013,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Quinn.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Rakan",
+    "name": "Rakan",
+    "gender": "Male",
+    "species": ["Vastaya"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2017,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Rakan.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 48,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Rammus",
+    "name": "Rammus",
+    "gender": "Male",
+    "species": ["Magicborn"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shurima"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Rammus.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 96,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "RekSai",
+    "name": "Rek'Sai",
+    "gender": "Female",
+    "species": ["Void-being"],
+    "position": ["Jungle"],
+    "resource": "Rage",
+    "range_type": "Melee",
+    "region": ["The Void", "Shurima"],
+    "release_year": 2014,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/RekSai.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 144,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Rell",
+    "name": "Rell",
+    "gender": "Female",
+    "species": ["Human", "Magically Altered", "Magicborn"],
+    "position": ["Support", "Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2020,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Rell.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 192,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Renata",
+    "name": "Renata Glasc",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun"],
+    "release_year": 2022,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Renata.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 240,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Renekton",
+    "name": "Renekton",
+    "gender": "Male",
+    "species": ["God-Warrior"],
+    "position": ["Top", "Middle"],
+    "resource": "Fury",
+    "range_type": "Melee",
+    "region": ["Shurima"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Renekton.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 288,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Rengar",
+    "name": "Rengar",
+    "gender": "Male",
+    "species": ["Vastaya"],
+    "position": ["Jungle", "Top"],
+    "resource": "Ferocity",
+    "range_type": "Melee",
+    "region": ["Ixtal", "Shurima"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Rengar.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 336,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Riven",
+    "name": "Riven",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Top"],
+    "resource": "Manaless",
+    "range_type": "Melee",
+    "region": ["Noxus", "Ionia"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Riven.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 384,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Rumble",
+    "name": "Rumble",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Top", "Middle"],
+    "resource": "Heat",
+    "range_type": "Melee",
+    "region": ["Bandle City", "Shurima"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Rumble.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 432,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ryze",
+    "name": "Ryze",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Middle", "Top"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Runeterra"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ryze.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 0,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Samira",
+    "name": "Samira",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Noxus", "Shurima"],
+    "release_year": 2020,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Samira.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 48,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Sejuani",
+    "name": "Sejuani",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Jungle", "Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Sejuani.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 96,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Senna",
+    "name": "Senna",
+    "gender": "Female",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Support", "Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shadow Isles", "Demacia"],
+    "release_year": 2019,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Senna.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 144,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Seraphine",
+    "name": "Seraphine",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Support", "Bottom", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Piltover", "Zaun"],
+    "release_year": 2020,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Seraphine.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 192,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Sett",
+    "name": "Sett",
+    "gender": "Male",
+    "species": ["Human", "Vastaya"],
+    "position": ["Top", "Middle"],
+    "resource": "Grit",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2020,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Sett.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 240,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Shaco",
+    "name": "Shaco",
+    "gender": "Male",
+    "species": ["Magically Altered"],
+    "position": ["Jungle", "Support"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Runeterra"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Shaco.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 288,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Shen",
+    "name": "Shen",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Top", "Support"],
+    "resource": "Energy",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Shen.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 336,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Shyvana",
+    "name": "Shyvana",
+    "gender": "Female",
+    "species": ["Magically Altered"],
+    "position": ["Jungle", "Top"],
+    "resource": "Fury",
+    "range_type": "Melee",
+    "region": ["Demacia"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Shyvana.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 384,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Skarner",
+    "name": "Skarner",
+    "gender": "Male",
+    "species": ["Magicborn"],
+    "position": ["Jungle", "Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Ixtal"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Skarner.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 432,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Velkoz",
+    "name": "Vel'Koz",
+    "gender": "Male",
+    "species": ["Void-being"],
+    "position": ["Support", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["The Void"],
+    "release_year": 2014,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Velkoz.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 0,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Vex",
+    "name": "Vex",
+    "gender": "Female",
+    "species": ["Yordle"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shadow Isles", "Bandle City"],
+    "release_year": 2021,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Vex.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 48,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Vi",
+    "name": "Vi",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Piltover", "Zaun"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Vi.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 96,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Viego",
+    "name": "Viego",
+    "gender": "Male",
+    "species": ["Undead"],
+    "position": ["Jungle"],
+    "resource": "Manaless",
+    "range_type": "Melee",
+    "region": ["Shadow Isles", "Camavor"],
+    "release_year": 2021,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Viego.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 144,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Viktor",
+    "name": "Viktor",
+    "gender": "Male",
+    "species": ["Cyborg", "Human"],
+    "position": ["Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun", "Piltover"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Viktor.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 192,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Vladimir",
+    "name": "Vladimir",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Middle", "Top"],
+    "resource": "Blood Well",
+    "range_type": "Ranged",
+    "region": ["Noxus", "Camavor"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Vladimir.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 240,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Volibear",
+    "name": "Volibear",
+    "gender": "Male",
+    "species": ["God"],
+    "position": ["Jungle", "Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Volibear.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 288,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Warwick",
+    "name": "Warwick",
+    "gender": "Male",
+    "species": ["Cyborg", "Magically Altered"],
+    "position": ["Jungle", "Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Zaun"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Warwick.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 336,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Xayah",
+    "name": "Xayah",
+    "gender": "Female",
+    "species": ["Vastaya"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2017,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Xayah.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 384,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Xerath",
+    "name": "Xerath",
+    "gender": "Male",
+    "species": ["God-Warrior"],
+    "position": ["Support", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shurima"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Xerath.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 432,
+        "y": 192,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "XinZhao",
+    "name": "Xin Zhao",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Jungle"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Demacia", "Ionia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/XinZhao.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 0,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Yasuo",
+    "name": "Yasuo",
+    "gender": "Male",
+    "species": ["Human"],
+    "position": ["Middle", "Bottom"],
+    "resource": "Flow",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2013,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Yasuo.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 48,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Yone",
+    "name": "Yone",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Middle", "Top"],
+    "resource": "Manaless",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2020,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Yone.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 96,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Yorick",
+    "name": "Yorick",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shadow Isles"],
+    "release_year": 2011,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Yorick.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 144,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Yuumi",
+    "name": "Yuumi",
+    "gender": "Female",
+    "species": ["Magically Altered", "Cat"],
+    "position": ["Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bandle City"],
+    "release_year": 2019,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Yuumi.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 192,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Zac",
+    "name": "Zac",
+    "gender": "Male",
+    "species": ["Magically Altered"],
+    "position": ["Jungle", "Top"],
+    "resource": "Health",
+    "range_type": "Melee",
+    "region": ["Zaun"],
+    "release_year": 2013,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Zac.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 240,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Zed",
+    "name": "Zed",
+    "gender": "Male",
+    "species": ["Human", "Magically Altered"],
+    "position": ["Middle"],
+    "resource": "Energy",
+    "range_type": "Melee",
+    "region": ["Ionia"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Zed.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 288,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Zeri",
+    "name": "Zeri",
+    "gender": "Female",
+    "species": ["Human", "Magicborn"],
+    "position": ["Bottom"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun"],
+    "release_year": 2022,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Zeri.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 336,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ziggs",
+    "name": "Ziggs",
+    "gender": "Male",
+    "species": ["Yordle"],
+    "position": ["Bottom", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun", "Bandle City"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ziggs.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 384,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Zilean",
+    "name": "Zilean",
+    "gender": "Male",
+    "species": ["Human", "Magicborn"],
+    "position": ["Support", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Icathia", "Shurima"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Zilean.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 432,
+        "y": 240,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Zoe",
+    "name": "Zoe",
+    "gender": "Female",
+    "species": ["Aspect", "Human"],
+    "position": ["Middle", "Support"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Targon"],
+    "release_year": 2017,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Zoe.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 0,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Zyra",
+    "name": "Zyra",
+    "gender": "Female",
+    "species": ["Human, Plant"],
+    "position": ["Support", "Jungle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ixtal"],
+    "release_year": 2012,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Zyra.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 48,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Smolder",
+    "name": "Smolder",
+    "gender": "Male",
+    "species": ["Dragon"],
+    "position": ["Bottom", "Middle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Camavor"],
+    "release_year": 2024,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Smolder.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 192,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Ambessa",
+    "name": "Ambessa",
+    "gender": "Female",
+    "species": ["Human"],
+    "position": ["Top", "Jungle"],
+    "resource": "Energy",
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2024,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Ambessa.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 288,
+        "y": 288,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Sion",
+    "name": "Sion",
+    "gender": "Male",
+    "species": ["Revenant"],
+    "position": ["Top"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Sion.png",
+      "sprite": {
+        "file": "champion1.png",
+        "x": 384,
+        "y": 48,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  {
+    "id": "Urgot",
+    "name": "Urgot",
+    "gender": "Male",
+    "position": ["Top"],
+    "species": ["Cyborg", "Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun", "Noxus"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Urgot.png"
+    }
+  },
+  {
+    "id": "K'Sante",
+    "name": "K'Sante",
+    "gender": "Male",
+    "position": ["Top"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shurima"],
+    "release_year": 2022,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/KSante.png"
+    }
+  },
+  {
+    "id": "Mel",
+    "name": "Mel",
+    "gender": "Female",
+    "position": ["Middle", "Support"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Piltover", "Noxus"],
+    "release_year": 2025,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.12.1/img/champion/Mel.png"
+    }
+  },
+  {
+    "id": "Singed",
+    "name": "Singed",
+    "gender": "Male",
+    "position": ["Top"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Zaun"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Singed.png"
+    }
+  },
+  {
+    "id": "Sivir",
+    "name": "Sivir",
+    "gender": "Female",
+    "position": ["Bottom"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shurima"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Sivir.png"
+    }
+  },
+  {
+    "id": "Sona",
+    "name": "Sona",
+    "gender": "Female",
+    "position": ["Support"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Demacia"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Sona.png"
+    }
+  },
+  {
+    "id": "Soraka",
+    "name": "Soraka",
+    "gender": "Female",
+    "position": ["Support"],
+    "species": ["Celestial"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Targon", "Ionia"],
+    "release_year": 2009,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Soraka.png"
+    }
+  },
+  {
+    "id": "Swain",
+    "name": "Swain",
+    "gender": "Male",
+    "position": ["Middle", "Support"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Noxus"],
+    "release_year": 2010,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Swain.png"
+    }
+  },
+  {
+    "id": "Sylas",
+    "name": "Sylas",
+    "gender": "Male",
+    "position": ["Middle", "Top"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Demacia", "Freljord"],
+    "release_year": 2019,
+    "assets": {
+      "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Sylas.png"
+    }
+  },
+  {
+    "id": "Syndra",
+    "name": "Syndra",
+    "gender": "Female",
+    "position": ["Middle"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2012,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Syndra.png" }
+  },
+  {
+    "id": "Tahm Kench",
+    "name": "Tahm Kench",
+    "gender": "Male",
+    "position": ["Support", "Top"],
+    "species": ["Demon"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Runeterra", "Bilgewater"],
+    "release_year": 2015,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/TahmKench.png" }
+  },
+  {
+    "id": "Taliyah",
+    "name": "Taliyah",
+    "gender": "Female",
+    "position": ["Jungle", "Mid"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shurima"],
+    "release_year": 2016,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Taliyah.png" }
+  },
+  {
+    "id": "Talon",
+    "name": "Talon",
+    "gender": "Male",
+    "position": ["Middle", "Jungle"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Noxus"],
+    "release_year": 2011,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Talon.png" }
+  },
+  {
+    "id": "Taric",
+    "name": "Taric",
+    "gender": "Male",
+    "position": ["Support"],
+    "species": ["Aspect", "Human"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Targon", "Demacia"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Taric.png" }
+  },
+  {
+    "id": "Teemo",
+    "name": "Teemo",
+    "gender": "Male",
+    "position": ["Top"],
+    "species": ["Yordle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bandle City"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Teemo.png" }
+  },
+  {
+    "id": "Thresh",
+    "name": "Thresh",
+    "gender": "Male",
+    "position": ["Support"],
+    "species": ["Undead"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Shadow Isles"],
+    "release_year": 2013,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Thresh.png" }
+  },
+  {
+    "id": "Tristiana",
+    "name": "Tristana",
+    "gender": "Female",
+    "position": ["Bottom", "Mid"],
+    "species": ["Yordle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bandle City"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Tristana.png" }
+  },
+  {
+    "id": "Trundle",
+    "name": "Trundle",
+    "gender": "Male",
+    "position": ["Jungle", "Top"],
+    "species": ["Troll"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2010,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Trundle.png" }
+  },
+  {
+    "id": "Tryndamere",
+    "name": "Tryndamere",
+    "gender": "Male",
+    "position": ["Top", "Mid"],
+    "species": ["Human"],
+    "resource": "Fury",
+    "range_type": "Melee",
+    "region": ["Freljord"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Tryndamere.png" }
+  },
+  {
+    "id": "Twisted Fate",
+    "name": "Twisted Fate",
+    "gender": "Male",
+    "position": ["Middle", "Bottom"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bilgewater"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/TwistedFate.png" }
+  },
+  {
+    "id": "Twitch",
+    "name": "Twitch",
+    "gender": "Male",
+    "position": ["Bottom", "Support"],
+    "species": ["Plague Rat"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Zaun"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Twitch.png" }
+  },
+  {
+    "id": "Udyr",
+    "name": "Udyr",
+    "gender": "Male",
+    "position": ["Jungle", "Top"],
+    "species": ["Human", "Spiritualist"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Freljord", "Ionia"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Udyr.png" }
+  },
+  {
+    "id": "Varus",
+    "name": "Varus",
+    "gender": "Male",
+    "position": ["Bottom", "Middle"],
+    "species": ["Darkin", "Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Runeterra", "Ionia"],
+    "release_year": 2012,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Varus.png" }
+  },
+  {
+    "id": "Vayne",
+    "name": "Vayne",
+    "gender": "Female",
+    "position": ["Bottom", "Top"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Demacia"],
+    "release_year": 2011,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Vayne.png" }
+  },
+  {
+    "id": "Veigar",
+    "name": "Veigar",
+    "gender": "Male",
+    "position": ["Middle"],
+    "species": ["Yordle"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Bandle City", "Noxus"],
+    "release_year": 2009,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Veigar.png" }
+  },
+  {
+    "id": "Yunara",
+    "name": "Yunara",
+    "gender": "Female",
+    "position": ["Bottom"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "range_type": "Ranged",
+    "region": ["Ionia"],
+    "release_year": 2025,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/15.14.1/img/champion/Yunara.png" }
+  },
+  {
+    "id": "Zaahen",
+    "name": "Zaahen",
+    "gender": "Male",
+    "position": ["Top", "Middle"],
+    "species": ["Darkin", "God-Warrior"],
+    "resource": "Mana",
+    "range_type": "Melee",
+    "region": ["Shurima"],
+    "release_year": 2025,
+    "assets": { "icon": "https://ddragon.leagueoflegends.com/cdn/15.23.1/img/champion/Zaahen.png" }
+  }
+]

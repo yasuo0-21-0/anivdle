@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "test": "vitest"
+  },
+  "name": "frontend",
+  "version": "1.0.0",
+  "main": "display.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "vitest": "^4.1.9"
+  }
+}
