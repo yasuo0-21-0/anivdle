@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import db from '../src/config/db.js';
-import champions from '../../frontend/champions.json' assert { type: 'json' };
+import champions from '../../frontend/champions.json' with { type: 'json' };
 
 for (const champion of champions) {
     try {

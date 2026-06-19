@@ -1053,7 +1053,7 @@
     "id": "Jax",
     "name": "Jax",
     "gender": "Male",
-    "species": ["Magically Altered"],
+    "species": ["Unknown"],
     "position": ["Top", "Jungle"],
     "resource": "Mana",
     "range_type": "Melee",
@@ -1582,7 +1582,7 @@
     "position": ["Top", "Middle", "Support"],
     "resource": "Mana",
     "range_type": "Melee",
-    "region": ["Icathia", "Shurima"],
+    "region": ["Ixtal", "Shurima"],
     "release_year": 2009,
     "assets": {
       "icon": "https://ddragon.leagueoflegends.com/cdn/14.23.1/img/champion/Malphite.png",

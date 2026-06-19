@@ -26,7 +26,7 @@ async function get_dailyChampion(today) {
     daily.position = safeParse(daily.position);
     daily.species = safeParse(daily.species);
     daily.region = safeParse(daily.region);
-    console.log(`Champion: ${daily.name} ID: ${daily.id}`);
+    //console.log(`Champion: ${daily.name} ID: ${daily.id}`);
     return daily;
 }
 
@@ -46,7 +46,7 @@ router.get('/champions', async (req, res) => {
 });
 
 router.get('/daily', authenticate, async (req, res) => {
-    try {
+    try { 
         const today = new Date().toISOString().split('T')[0];
         const dailyChampion = await get_dailyChampion(today);
         if (!dailyChampion) return res.status(404).json({ msg: 'No champions loaded' });
@@ -118,7 +118,7 @@ router.post('/guess', authenticate, async (req, res) => {
         };
 
         res.json({
-            isCorrect, streak, tries, championName: secret.name,
+            isCorrect, streak, tries, championName: isCorrect ? secret.name: null,
             comparison: {
                 gender: guess.gender === secret.gender,
                 position: compareArrays(guess.position, secret.position),
